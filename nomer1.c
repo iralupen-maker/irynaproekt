@@ -1,14 +1,19 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
+int main() {
+	
+	float a, b, r, x, y;
+	printf("Vvedit a ta b (koordinaty tsentra kola): ");
+	scanf("%f %f", &a, &b);
+	printf("Vvedit r (radius kola): ");
+	scanf("%f", &r);
+	printf("Vvedit x ta y (koordinaty tochi): ");
+	scanf("%f %f", &x, &y);
 
-int main()
-{
-    float rebro;
-    printf("Vvedit dovzhynu rebra kuba:");
-    scanf("%f", &rebro);
+	if ((x-a) * (x-a) + (y-b) * (y-b) <= r * r)
+		printf("1\n");
+	else
+		printf("0\n");
 
-    printf("S= %f", 6 * rebro * rebro);
-    printf("V= %f", rebro    * rebro * rebro);
-
-    return 0;
+	return 0;
 }

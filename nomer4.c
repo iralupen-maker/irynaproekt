@@ -3,14 +3,36 @@
 
 int main()
 {
-	unsigned char x;
-	int temp;
+    int num;
+    int sum = 0;
+    int count = 0;
+    float average;
+    int i;          
 
-	printf("Enter a number (0-255): ");
-	scanf(" %d", &temp);
-	x = temp;
-	printf(" Pochatkoviy chislo: %d\n", x);
-	printf("Molodschi 4 bity: %d\n", x & 0x0F);
+    printf("Vvodte tsili chysla (9999 dlya zavershennya):\n");
 
-	return 0;
+    for (i = 0; i < 1000; i = i + 1)
+    {
+        scanf("%d", &num);
+
+       
+        if (num == 9999)
+        {
+            break;
+        }
+        sum = sum + num;
+        count = count + 1;
+    }
+
+    if (count > 0)
+    {
+        average = (float)sum / count;
+        printf("Serednye arifmetychne: %.2f\n", average);
+    }
+    else
+    {
+        printf("Zhodnogo chysla dlya pidrakhunku ne vvedeno.\n");
+    }
+
+    return 0;
 }
